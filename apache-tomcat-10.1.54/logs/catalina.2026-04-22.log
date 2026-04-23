@@ -1,0 +1,771 @@
+22-Apr-2026 21:25:43.524 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 21:25:43.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 21:25:43.534 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 21:25:43.534 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 21:25:43.534 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 21:25:43.534 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 21:25:43.534 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 21:25:43.535 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 21:25:43.535 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 21:25:43.535 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:25:43.536 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:25:43.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 21:25:43.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 21:25:43.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 21:25:43.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 21:25:43.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 21:25:43.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 21:25:43.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 21:25:43.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 21:25:43.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 21:25:43.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 21:25:43.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 21:25:43.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:25:43.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:25:43.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 21:25:43.570 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 21:25:43.998 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:25:44.047 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [768] milliseconds
+22-Apr-2026 21:25:44.128 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 21:25:44.139 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 21:25:44.193 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 21:25:45.510 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 21:25:45.611 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,417] ms
+22-Apr-2026 21:25:45.612 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 21:25:45.650 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [38] ms
+22-Apr-2026 21:25:45.651 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 21:25:46.030 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [379] ms
+22-Apr-2026 21:25:46.031 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 21:25:46.072 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [41] ms
+22-Apr-2026 21:25:46.073 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 21:25:46.103 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [29] ms
+22-Apr-2026 21:25:46.104 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 21:25:46.124 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [21] ms
+22-Apr-2026 21:25:46.130 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:25:46.178 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2128] milliseconds
+22-Apr-2026 21:39:00.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 21:39:00.141 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 21:39:00.141 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 21:39:00.141 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 21:39:00.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 21:39:00.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 21:39:00.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 21:39:00.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 21:39:00.143 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 21:39:00.144 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:39:00.144 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:39:00.165 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 21:39:00.165 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 21:39:00.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 21:39:00.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 21:39:00.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 21:39:00.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 21:39:00.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 21:39:00.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 21:39:00.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 21:39:00.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 21:39:00.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 21:39:00.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:39:00.168 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:39:00.168 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 21:39:00.178 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 21:39:00.523 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:39:00.554 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1084)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:520)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:955)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:709)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:732)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:299)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:565)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:264)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:219)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1432)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1445)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:82)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1082)
+		... 11 more
+22-Apr-2026 21:39:00.556 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [2118] milliseconds
+22-Apr-2026 21:39:00.614 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 21:39:00.615 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 21:39:00.649 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 21:39:00.653 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/voting-system]
+22-Apr-2026 21:39:00.951 WARNING [Catalina-utility-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [voting-system] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+22-Apr-2026 21:39:00.977 WARNING [Catalina-utility-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [voting-system] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1852)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:79)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:151)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:229)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:01.230 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ExpandWar.deleteDir [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system\META-INF\maven\com.votingsystem\online-voting-system] could not be completely deleted. The presence of the remaining files may cause problems
+22-Apr-2026 21:39:01.231 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ExpandWar.deleteDir [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system\META-INF\maven\com.votingsystem] could not be completely deleted. The presence of the remaining files may cause problems
+22-Apr-2026 21:39:01.232 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ExpandWar.deleteDir [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system\META-INF\maven] could not be completely deleted. The presence of the remaining files may cause problems
+22-Apr-2026 21:39:01.232 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ExpandWar.deleteDir [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system\META-INF] could not be completely deleted. The presence of the remaining files may cause problems
+22-Apr-2026 21:39:01.248 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ExpandWar.deleteDir [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system\WEB-INF\lib] could not be completely deleted. The presence of the remaining files may cause problems
+22-Apr-2026 21:39:01.249 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ExpandWar.deleteDir [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system\WEB-INF] could not be completely deleted. The presence of the remaining files may cause problems
+22-Apr-2026 21:39:01.249 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ExpandWar.deleteDir [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system] could not be completely deleted. The presence of the remaining files may cause problems
+22-Apr-2026 21:39:01.249 SEVERE [Catalina-utility-1] org.apache.catalina.startup.ExpandWar.delete [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system] could not be completely deleted. The presence of the remaining files may cause problems
+22-Apr-2026 21:39:01.259 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 21:39:01.980 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 21:39:02.080 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+22-Apr-2026 21:39:02.081 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/voting-system] startup failed due to previous errors
+22-Apr-2026 21:39:02.098 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,447] ms
+22-Apr-2026 21:39:02.099 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 21:39:02.096 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.105 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.108 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.108 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.108 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.110 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.110 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.110 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.111 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.111 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.111 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.111 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.111 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.113 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.113 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.114 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.116 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.118 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.119 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.121 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.121 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.121 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.121 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1575)
+22-Apr-2026 21:39:02.146 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [47] ms
+22-Apr-2026 21:39:02.146 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 21:39:02.421 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [275] ms
+22-Apr-2026 21:39:02.421 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 21:39:02.454 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [33] ms
+22-Apr-2026 21:39:02.454 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 21:39:02.482 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [28] ms
+22-Apr-2026 21:39:02.484 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 21:39:02.505 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [20] ms
+22-Apr-2026 21:39:02.509 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1952] milliseconds
+22-Apr-2026 21:39:02.528 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8005] (base port [8005] and offset [0])
+	java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:565)
+		at java.base/sun.nio.ch.Net.bind(Net.java:554)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:389)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:276)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:531)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:848)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:796)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:342)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+22-Apr-2026 21:39:02.530 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:39:02.530 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+22-Apr-2026 21:39:02.547 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:39:02.551 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:39:02.917 INFO [Catalina-utility-1] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 21:39:02.961 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,697] ms
+22-Apr-2026 21:39:34.672 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 21:39:34.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 21:39:34.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 21:39:34.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 21:39:34.682 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 21:39:34.682 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 21:39:34.683 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 21:39:34.683 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 21:39:34.683 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 21:39:34.683 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:39:34.683 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:39:34.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 21:39:34.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 21:39:34.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 21:39:34.706 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 21:39:34.706 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 21:39:34.706 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 21:39:34.706 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 21:39:34.706 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 21:39:34.706 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 21:39:34.708 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 21:39:34.708 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 21:39:34.708 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:39:34.708 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:39:34.708 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 21:39:34.731 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 21:39:35.872 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:39:35.894 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1540] milliseconds
+22-Apr-2026 21:39:35.947 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 21:39:35.947 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 21:39:35.988 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 21:39:37.142 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 21:39:37.322 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,335] ms
+22-Apr-2026 21:39:37.322 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 21:39:37.367 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [45] ms
+22-Apr-2026 21:39:37.367 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 21:39:37.744 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [377] ms
+22-Apr-2026 21:39:37.746 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 21:39:37.790 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [44] ms
+22-Apr-2026 21:39:37.791 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 21:39:37.821 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [29] ms
+22-Apr-2026 21:39:37.821 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 21:39:37.838 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [17] ms
+22-Apr-2026 21:39:37.846 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:39:37.896 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1999] milliseconds
+22-Apr-2026 21:48:28.716 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 21:48:28.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 21:48:28.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 21:48:28.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 21:48:28.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 21:48:28.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 21:48:28.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 21:48:28.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 21:48:28.728 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 21:48:28.728 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:48:28.730 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:48:28.752 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 21:48:28.752 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 21:48:28.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:48:28.756 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:48:28.756 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 21:48:28.775 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 21:48:29.137 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:48:29.168 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [808] milliseconds
+22-Apr-2026 21:48:29.226 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 21:48:29.226 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 21:48:29.261 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 21:48:31.067 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 21:48:31.904 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [365] milliseconds.
+22-Apr-2026 21:48:31.928 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [2,665] ms
+22-Apr-2026 21:48:31.928 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 21:48:31.961 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [33] ms
+22-Apr-2026 21:48:31.961 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 21:48:32.232 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [271] ms
+22-Apr-2026 21:48:32.232 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 21:48:32.261 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [29] ms
+22-Apr-2026 21:48:32.261 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 21:48:32.282 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [21] ms
+22-Apr-2026 21:48:32.282 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 21:48:32.299 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [17] ms
+22-Apr-2026 21:48:32.303 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:48:32.344 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3173] milliseconds
+22-Apr-2026 21:56:18.432 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 21:56:18.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 21:56:18.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 21:56:18.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 21:56:18.441 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 21:56:18.441 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 21:56:18.441 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 21:56:18.441 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 21:56:18.441 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 21:56:18.441 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:56:18.443 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:56:18.462 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 21:56:18.462 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 21:56:18.462 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 21:56:18.462 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 21:56:18.462 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 21:56:18.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 21:56:18.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 21:56:18.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 21:56:18.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 21:56:18.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 21:56:18.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 21:56:18.465 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:56:18.466 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:56:18.466 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 21:56:18.474 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 21:56:18.926 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:56:18.961 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [836] milliseconds
+22-Apr-2026 21:56:19.042 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 21:56:19.042 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 21:56:19.076 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 21:56:20.917 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 21:56:20.998 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,922] ms
+22-Apr-2026 21:56:21.000 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 21:56:21.024 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [24] ms
+22-Apr-2026 21:56:21.024 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 21:56:21.336 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [312] ms
+22-Apr-2026 21:56:21.336 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 21:56:21.382 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [46] ms
+22-Apr-2026 21:56:21.382 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 21:56:21.526 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [144] ms
+22-Apr-2026 21:56:21.526 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 21:56:21.580 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [52] ms
+22-Apr-2026 21:56:21.586 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:56:22.946 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3983] milliseconds
+22-Apr-2026 21:59:09.978 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 21:59:09.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 21:59:09.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 21:59:09.986 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 21:59:09.986 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 21:59:09.986 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 21:59:09.986 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 21:59:09.986 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 21:59:09.986 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 21:59:09.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:59:09.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 21:59:10.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 21:59:10.018 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 21:59:10.322 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:59:10.354 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [604] milliseconds
+22-Apr-2026 21:59:10.406 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 21:59:10.406 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 21:59:10.430 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 21:59:11.880 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 21:59:11.947 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,517] ms
+22-Apr-2026 21:59:11.948 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 21:59:11.974 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [26] ms
+22-Apr-2026 21:59:11.974 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 21:59:12.206 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [231] ms
+22-Apr-2026 21:59:12.207 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 21:59:12.230 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [23] ms
+22-Apr-2026 21:59:12.230 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 21:59:12.249 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [18] ms
+22-Apr-2026 21:59:12.249 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 21:59:12.270 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [21] ms
+22-Apr-2026 21:59:12.276 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 21:59:12.309 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1952] milliseconds
+22-Apr-2026 22:15:07.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 22:15:07.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 22:15:07.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 22:15:07.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 22:15:07.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 22:15:07.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 22:15:07.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 22:15:07.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 22:15:07.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 22:15:07.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:15:07.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:15:07.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 22:15:07.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 22:15:07.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 22:15:07.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 22:15:07.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 22:15:07.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 22:15:07.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 22:15:07.206 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 22:15:07.206 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 22:15:07.206 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 22:15:07.206 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 22:15:07.206 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:15:07.206 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:15:07.208 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 22:15:07.222 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 22:15:07.638 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:15:07.680 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [876] milliseconds
+22-Apr-2026 22:15:07.761 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 22:15:07.761 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 22:15:07.804 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 22:15:09.162 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 22:15:09.254 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,448] ms
+22-Apr-2026 22:15:09.254 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 22:15:09.282 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [28] ms
+22-Apr-2026 22:15:09.283 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 22:15:09.612 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [329] ms
+22-Apr-2026 22:15:09.616 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 22:15:09.654 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [42] ms
+22-Apr-2026 22:15:09.654 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 22:15:09.680 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [26] ms
+22-Apr-2026 22:15:09.682 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 22:15:09.704 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [24] ms
+22-Apr-2026 22:15:09.708 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:15:09.754 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2072] milliseconds
+22-Apr-2026 22:19:05.526 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 22:19:05.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 22:19:05.536 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 22:19:05.536 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 22:19:05.536 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 22:19:05.537 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 22:19:05.537 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 22:19:05.538 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 22:19:05.538 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 22:19:05.538 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:19:05.538 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:19:05.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 22:19:05.574 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 22:19:05.930 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:19:05.958 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [692] milliseconds
+22-Apr-2026 22:19:06.018 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 22:19:06.018 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 22:19:06.051 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 22:19:07.158 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 22:19:07.242 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,195] ms
+22-Apr-2026 22:19:07.244 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 22:19:07.272 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [27] ms
+22-Apr-2026 22:19:07.272 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 22:19:07.611 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [339] ms
+22-Apr-2026 22:19:07.611 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 22:19:08.346 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [735] ms
+22-Apr-2026 22:19:08.346 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 22:19:08.530 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [180] ms
+22-Apr-2026 22:19:08.530 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 22:19:08.630 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [100] ms
+22-Apr-2026 22:19:08.633 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:19:10.423 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [4462] milliseconds
+22-Apr-2026 22:24:02.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 22:24:02.780 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 22:24:02.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 22:24:02.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 22:24:02.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 22:24:02.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 22:24:02.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 22:24:02.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 22:24:02.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 22:24:02.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:24:02.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:24:02.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 22:24:02.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 22:24:02.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 22:24:02.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 22:24:02.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 22:24:02.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 22:24:02.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 22:24:02.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 22:24:02.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 22:24:02.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 22:24:02.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 22:24:02.817 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:24:02.817 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:24:02.817 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 22:24:02.830 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 22:24:03.244 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:24:03.286 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [925] milliseconds
+22-Apr-2026 22:24:03.391 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 22:24:03.393 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 22:24:03.432 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 22:24:05.096 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 22:24:05.204 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,771] ms
+22-Apr-2026 22:24:05.204 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 22:24:05.235 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [28] ms
+22-Apr-2026 22:24:05.235 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 22:24:05.638 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [403] ms
+22-Apr-2026 22:24:05.638 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 22:24:05.696 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [58] ms
+22-Apr-2026 22:24:05.696 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 22:24:05.730 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [34] ms
+22-Apr-2026 22:24:05.732 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 22:24:05.754 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [24] ms
+22-Apr-2026 22:24:05.762 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:24:05.812 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2524] milliseconds
+22-Apr-2026 22:36:39.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 22:36:39.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 22:36:39.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 22:36:39.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 22:36:39.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 22:36:39.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 22:36:39.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 22:36:39.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 22:36:39.474 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 22:36:39.474 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:36:39.474 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:36:39.490 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 22:36:39.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 22:36:39.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 22:36:39.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 22:36:39.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 22:36:39.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 22:36:39.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 22:36:39.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 22:36:39.494 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 22:36:39.494 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 22:36:39.494 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 22:36:39.494 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:36:39.494 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:36:39.494 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 22:36:39.511 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 22:36:40.032 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:36:40.079 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [880] milliseconds
+22-Apr-2026 22:36:40.161 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 22:36:40.161 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 22:36:40.220 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war]
+22-Apr-2026 22:36:41.496 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+22-Apr-2026 22:36:41.596 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,378] ms
+22-Apr-2026 22:36:41.596 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 22:36:41.643 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [47] ms
+22-Apr-2026 22:36:41.643 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 22:36:42.120 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [477] ms
+22-Apr-2026 22:36:42.120 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 22:36:42.165 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [45] ms
+22-Apr-2026 22:36:42.165 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 22:36:42.204 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [39] ms
+22-Apr-2026 22:36:42.204 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 22:36:42.241 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [37] ms
+22-Apr-2026 22:36:42.247 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:36:42.301 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2220] milliseconds
+22-Apr-2026 22:53:07.986 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+22-Apr-2026 22:53:07.994 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+22-Apr-2026 22:53:07.994 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+22-Apr-2026 22:53:07.994 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+22-Apr-2026 22:53:07.996 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+22-Apr-2026 22:53:07.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+22-Apr-2026 22:53:07.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-23
+22-Apr-2026 22:53:07.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           23.0.2+7-58
+22-Apr-2026 22:53:07.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+22-Apr-2026 22:53:07.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:53:07.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:53:08.014 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\conf\logging.properties
+22-Apr-2026 22:53:08.014 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+22-Apr-2026 22:53:08.014 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+22-Apr-2026 22:53:08.014 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+22-Apr-2026 22:53:08.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+22-Apr-2026 22:53:08.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+22-Apr-2026 22:53:08.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+22-Apr-2026 22:53:08.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+22-Apr-2026 22:53:08.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+22-Apr-2026 22:53:08.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+22-Apr-2026 22:53:08.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+22-Apr-2026 22:53:08.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:53:08.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54
+22-Apr-2026 22:53:08.017 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\temp
+22-Apr-2026 22:53:08.026 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;c:\Users\mohdi\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python312\Scripts\;C:\Python312\;D:\flutter\bin;C:\app\mohdi\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MongoDB\Server\7.0\bin;C:\MinGW\bin;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\build-tools\34.0.0;C:\Users\mohdi\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\mohdi\AppData\Local\Android\Sdk\platforms\android-34;C:\Users\mohdi\AppData\Local\Android\Sdk\platform-tools;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\MongoDB\Server\7.0\bin\mongodb-database-tools-windows-x86_64-100.9.4\bin;C:\Program Files\Git\;C:\Program Files\Git\bin;D:\Program Files\;C:\Users\mohdi\AppData\Local\Programs\Ollama;C:\Users\mohdi\AppData\Local\Programs\Microsoft VS Code\bin;D:\flutter\bin;C:\Users\mohdi\.gradle\wrapper\dists;C:\Users\mohdi\AppData\Roaming\npm;D:\Program\Antigravity\bin;.]
+22-Apr-2026 22:53:08.480 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:53:08.512 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [802] milliseconds
+22-Apr-2026 22:53:08.572 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+22-Apr-2026 22:53:08.573 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+22-Apr-2026 22:53:08.583 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs]
+22-Apr-2026 22:53:08.944 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\docs] has finished in [360] ms
+22-Apr-2026 22:53:08.944 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples]
+22-Apr-2026 22:53:09.244 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\examples] has finished in [300] ms
+22-Apr-2026 22:53:09.244 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager]
+22-Apr-2026 22:53:09.272 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\host-manager] has finished in [28] ms
+22-Apr-2026 22:53:09.272 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager]
+22-Apr-2026 22:53:09.296 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\manager] has finished in [24] ms
+22-Apr-2026 22:53:09.296 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT]
+22-Apr-2026 22:53:09.315 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [Z:\Vibe Coding Projects\Voting-System\apache-tomcat-10.1.54\webapps\ROOT] has finished in [16] ms
+22-Apr-2026 22:53:09.320 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+22-Apr-2026 22:53:09.351 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [838] milliseconds

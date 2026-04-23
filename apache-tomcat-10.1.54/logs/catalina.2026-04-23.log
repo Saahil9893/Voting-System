@@ -1,0 +1,258 @@
+23-Apr-2026 11:50:18.264 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+23-Apr-2026 11:50:18.279 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+23-Apr-2026 11:50:18.279 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+23-Apr-2026 11:50:18.279 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+23-Apr-2026 11:50:18.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+23-Apr-2026 11:50:18.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 11:50:18.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+23-Apr-2026 11:50:18.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.11+7-LTS-207
+23-Apr-2026 11:50:18.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+23-Apr-2026 11:50:18.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 11:50:18.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 11:50:18.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\conf\logging.properties
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 11:50:18.295 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 11:50:18.297 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 11:50:18.297 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 11:50:18.297 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 11:50:18.297 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\temp
+23-Apr-2026 11:50:18.301 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-24\bin;C:\Program Files\nodejs\;C:\Program Files\Git\bin;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Python\Python314\;C:\Users\SAAHIL SHAIKH\AppData\Local\Microsoft\WindowsApps;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\SAAHIL SHAIKH\AppData\Roaming\npm;C:\Program Files\Git\bin;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Antigravity\bin;.]
+23-Apr-2026 11:50:18.530 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 11:50:18.574 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [516] milliseconds
+23-Apr-2026 11:50:18.702 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 11:50:18.702 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+23-Apr-2026 11:50:18.762 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system.war]
+23-Apr-2026 11:50:18.791 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system] was found with a last modified time that did not match the associated WAR. It will be deleted.
+23-Apr-2026 11:50:20.473 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+23-Apr-2026 11:50:20.707 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [116] milliseconds.
+23-Apr-2026 11:50:20.742 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,980] ms
+23-Apr-2026 11:50:20.747 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\docs]
+23-Apr-2026 11:50:20.803 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\docs] has finished in [53] ms
+23-Apr-2026 11:50:20.803 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\examples]
+23-Apr-2026 11:50:21.367 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\examples] has finished in [564] ms
+23-Apr-2026 11:50:21.367 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\host-manager]
+23-Apr-2026 11:50:21.427 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\host-manager] has finished in [60] ms
+23-Apr-2026 11:50:21.427 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\manager]
+23-Apr-2026 11:50:21.475 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\manager] has finished in [42] ms
+23-Apr-2026 11:50:21.475 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\ROOT]
+23-Apr-2026 11:50:21.502 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\ROOT] has finished in [27] ms
+23-Apr-2026 11:50:21.517 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 11:50:21.670 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3099] milliseconds
+23-Apr-2026 12:21:08.597 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+23-Apr-2026 12:21:08.597 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:21:09.544 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+23-Apr-2026 12:21:09.603 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [voting-system] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+23-Apr-2026 12:21:09.614 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [voting-system] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.11/java.lang.Object.wait(Native Method)
+ java.base@17.0.11/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.11/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.11/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.11/java.lang.Thread.run(Thread.java:842)
+23-Apr-2026 12:21:09.615 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:21:09.626 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:29:09.327 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Could not contact [localhost:8005] (base port [8005] and offset [0]). Tomcat may not be running.
+23-Apr-2026 12:29:09.338 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Error stopping Catalina
+	java.net.ConnectException: Connection refused: connect
+		at java.base/sun.nio.ch.Net.connect0(Native Method)
+		at java.base/sun.nio.ch.Net.connect(Net.java:579)
+		at java.base/sun.nio.ch.Net.connect(Net.java:568)
+		at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:593)
+		at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+		at java.base/java.net.Socket.connect(Socket.java:633)
+		at java.base/java.net.Socket.connect(Socket.java:583)
+		at java.base/java.net.Socket.<init>(Socket.java:507)
+		at java.base/java.net.Socket.<init>(Socket.java:287)
+		at org.apache.catalina.startup.Catalina.stopServer(Catalina.java:654)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.stopServer(Bootstrap.java:390)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:479)
+23-Apr-2026 12:29:13.666 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+23-Apr-2026 12:29:13.678 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+23-Apr-2026 12:29:13.678 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+23-Apr-2026 12:29:13.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+23-Apr-2026 12:29:13.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+23-Apr-2026 12:29:13.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 12:29:13.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+23-Apr-2026 12:29:13.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.11+7-LTS-207
+23-Apr-2026 12:29:13.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+23-Apr-2026 12:29:13.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:29:13.684 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:29:13.695 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\conf\logging.properties
+23-Apr-2026 12:29:13.695 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 12:29:13.696 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 12:29:13.696 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 12:29:13.696 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+23-Apr-2026 12:29:13.696 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 12:29:13.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+23-Apr-2026 12:29:13.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 12:29:13.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 12:29:13.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 12:29:13.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 12:29:13.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:29:13.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:29:13.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\temp
+23-Apr-2026 12:29:13.703 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-24\bin;C:\Program Files\nodejs\;C:\Program Files\Git\bin;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Python\Python314\;C:\Users\SAAHIL SHAIKH\AppData\Local\Microsoft\WindowsApps;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\SAAHIL SHAIKH\AppData\Roaming\npm;C:\Program Files\Git\bin;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Antigravity\bin;.]
+23-Apr-2026 12:29:13.968 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:29:14.006 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [526] milliseconds
+23-Apr-2026 12:29:14.201 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 12:29:14.201 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+23-Apr-2026 12:29:14.259 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system.war]
+23-Apr-2026 12:29:14.290 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system] was found with a last modified time that did not match the associated WAR. It will be deleted.
+23-Apr-2026 12:29:15.698 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+23-Apr-2026 12:29:15.877 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [115] milliseconds.
+23-Apr-2026 12:29:15.915 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,661] ms
+23-Apr-2026 12:29:15.920 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\docs]
+23-Apr-2026 12:29:15.955 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\docs] has finished in [35] ms
+23-Apr-2026 12:29:15.960 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\examples]
+23-Apr-2026 12:29:16.325 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\examples] has finished in [370] ms
+23-Apr-2026 12:29:16.325 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\host-manager]
+23-Apr-2026 12:29:16.374 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\host-manager] has finished in [49] ms
+23-Apr-2026 12:29:16.374 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\manager]
+23-Apr-2026 12:29:16.421 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\manager] has finished in [47] ms
+23-Apr-2026 12:29:16.421 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\ROOT]
+23-Apr-2026 12:29:16.451 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\ROOT] has finished in [30] ms
+23-Apr-2026 12:29:16.455 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:29:16.568 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2561] milliseconds
+23-Apr-2026 12:36:24.714 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+23-Apr-2026 12:36:24.714 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:36:25.612 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+23-Apr-2026 12:36:25.669 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [voting-system] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+23-Apr-2026 12:36:25.669 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [voting-system] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.11/java.lang.Object.wait(Native Method)
+ java.base@17.0.11/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.11/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.11/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.11/java.lang.Thread.run(Thread.java:842)
+23-Apr-2026 12:36:25.682 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:36:25.702 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:37:11.301 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.11+7-LTS-207
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\conf\logging.properties
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:37:11.315 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\temp
+23-Apr-2026 12:37:11.334 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-24\bin;C:\Program Files\nodejs\;C:\Program Files\Git\bin;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Python\Python314\;C:\Users\SAAHIL SHAIKH\AppData\Local\Microsoft\WindowsApps;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\SAAHIL SHAIKH\AppData\Roaming\npm;C:\Program Files\Git\bin;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Antigravity\bin;.]
+23-Apr-2026 12:37:11.564 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:37:11.612 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [485] milliseconds
+23-Apr-2026 12:37:11.761 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 12:37:11.769 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+23-Apr-2026 12:37:11.857 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system.war]
+23-Apr-2026 12:37:11.902 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system] was found with a last modified time that did not match the associated WAR. It will be deleted.
+23-Apr-2026 12:37:13.279 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+23-Apr-2026 12:37:13.513 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [123] milliseconds.
+23-Apr-2026 12:37:13.539 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,682] ms
+23-Apr-2026 12:37:13.539 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\docs]
+23-Apr-2026 12:37:13.590 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\docs] has finished in [51] ms
+23-Apr-2026 12:37:13.594 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\examples]
+23-Apr-2026 12:37:13.951 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\examples] has finished in [361] ms
+23-Apr-2026 12:37:13.951 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\host-manager]
+23-Apr-2026 12:37:14.001 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\host-manager] has finished in [50] ms
+23-Apr-2026 12:37:14.001 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\manager]
+23-Apr-2026 12:37:14.035 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\manager] has finished in [34] ms
+23-Apr-2026 12:37:14.038 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\ROOT]
+23-Apr-2026 12:37:14.055 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\ROOT] has finished in [20] ms
+23-Apr-2026 12:37:14.062 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:37:14.173 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2561] milliseconds
+23-Apr-2026 12:45:14.266 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+23-Apr-2026 12:45:14.266 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:45:15.191 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+23-Apr-2026 12:45:15.234 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [voting-system] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+23-Apr-2026 12:45:15.240 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [voting-system] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.11/java.lang.Object.wait(Native Method)
+ java.base@17.0.11/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.11/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.11/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.11/java.lang.Thread.run(Thread.java:842)
+23-Apr-2026 12:45:15.252 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:45:15.264 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:46:15.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.11+7-LTS-207
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:46:15.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\conf\logging.properties
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 12:46:15.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 12:46:15.569 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:46:15.569 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54
+23-Apr-2026 12:46:15.569 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=c:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\temp
+23-Apr-2026 12:46:15.575 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-24\bin;C:\Program Files\nodejs\;C:\Program Files\Git\bin;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Python\Python314\;C:\Users\SAAHIL SHAIKH\AppData\Local\Microsoft\WindowsApps;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\SAAHIL SHAIKH\AppData\Roaming\npm;C:\Program Files\Git\bin;C:\Users\SAAHIL SHAIKH\AppData\Local\Programs\Antigravity\bin;.]
+23-Apr-2026 12:46:15.783 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:46:15.812 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [425] milliseconds
+23-Apr-2026 12:46:15.903 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 12:46:15.903 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+23-Apr-2026 12:46:15.944 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system.war]
+23-Apr-2026 12:46:15.963 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system] was found with a last modified time that did not match the associated WAR. It will be deleted.
+23-Apr-2026 12:46:17.156 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+23-Apr-2026 12:46:17.357 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\voting-system.war] has finished in [1,413] ms
+23-Apr-2026 12:46:17.357 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\docs]
+23-Apr-2026 12:46:17.393 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\docs] has finished in [36] ms
+23-Apr-2026 12:46:17.397 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\examples]
+23-Apr-2026 12:46:17.745 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\examples] has finished in [352] ms
+23-Apr-2026 12:46:17.745 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\host-manager]
+23-Apr-2026 12:46:17.782 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\host-manager] has finished in [36] ms
+23-Apr-2026 12:46:17.783 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\manager]
+23-Apr-2026 12:46:17.812 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\manager] has finished in [30] ms
+23-Apr-2026 12:46:17.812 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\ROOT]
+23-Apr-2026 12:46:17.841 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\SAAHIL SHAIKH\Downloads\Voting-System-main\Voting-System-main\apache-tomcat-10.1.54\webapps\ROOT] has finished in [29] ms
+23-Apr-2026 12:46:17.844 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:46:17.964 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2151] milliseconds
+23-Apr-2026 12:55:11.354 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+23-Apr-2026 12:55:11.354 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:55:12.149 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+23-Apr-2026 12:55:12.213 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [voting-system] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+23-Apr-2026 12:55:12.213 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [voting-system] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.11/java.lang.Object.wait(Native Method)
+ java.base@17.0.11/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.11/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.11/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.11/java.lang.Thread.run(Thread.java:842)
+23-Apr-2026 12:55:12.228 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 12:55:12.247 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
